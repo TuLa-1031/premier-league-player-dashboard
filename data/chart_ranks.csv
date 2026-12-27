@@ -1,0 +1,12 @@
+metric_id,player_rank,player_rank_of,team_rank,team_rank_of
+total_distance,14,17,3,21
+hi_run_distance,8,17,7,21
+num_hi_runs,9,17,6,21
+hs_run_distance,8,17,5,21
+num_hs_runs,10,17,6,21
+sprint_distance,8,17,7,21
+num_sprints,10,17,13,21
+high_accelerations,8,17,7,21
+high_decelerations,10,17,7,21
+top_speed,1,17,6,21
+recovery_time,8,17,10,21

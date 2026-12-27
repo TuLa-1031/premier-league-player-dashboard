@@ -1,0 +1,12 @@
+metric_id,label_en,label_vi,unit,match_total,display_value,player_rank,team_rank
+total_distance,Total Distance,Tổng quãng đường,m,10967,"10,967m",14,3
+hi_run_distance,HI Run Distance,Quãng đường chạy cường độ cao,m,1308,"1,308m",8,7
+num_hi_runs,Num HI Runs,Số lần chạy cường độ cao,count,151,151,9,6
+hs_run_distance,HS Run Distance,Quãng đường chạy tốc độ cao,m,924,924m,8,5
+num_hs_runs,Num HS Runs,Số lần chạy tốc độ cao,count,168,168,10,6
+sprint_distance,Sprint Distance,Quãng đường nước rút,m,385,385m,8,7
+num_sprints,Num Sprints,Số lần nước rút,count,47,47,10,13
+high_accelerations,High Accels.,Số lần tăng tốc mạnh,count,17,17,8,7
+high_decelerations,High Decels.,Số lần giảm tốc mạnh,count,10,10,10,7
+top_speed,Top Speed,Tốc độ tối đa,m/s,9.4,9.4m/s,1,6
+recovery_time,Recovery Time,Thời gian hồi phục,s,37,37s,8,10

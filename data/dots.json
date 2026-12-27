@@ -1,0 +1,1153 @@
+{
+  "source_image": "image.png",
+  "image_size": {
+    "width": 746,
+    "height": 1318
+  },
+  "scale": "-1 = far below average, 0 = average line, +1 = far above average",
+  "observations": [
+    {
+      "metric_id": "total_distance",
+      "group": "current",
+      "normalised_position": -0.3389,
+      "image_x_fraction": 0.3008,
+      "image_y_fraction": 0.1369,
+      "component_pixels": 535,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "previous_5",
+      "normalised_position": -0.1086,
+      "image_x_fraction": 0.3771,
+      "image_y_fraction": 0.1371,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "previous_5",
+      "normalised_position": 0.1677,
+      "image_x_fraction": 0.4685,
+      "image_y_fraction": 0.1372,
+      "component_pixels": 622,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "previous_5",
+      "normalised_position": 0.8432,
+      "image_x_fraction": 0.6921,
+      "image_y_fraction": 0.1371,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.7192,
+      "image_x_fraction": 0.1749,
+      "image_y_fraction": 0.1369,
+      "component_pixels": 148,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.514,
+      "image_x_fraction": 0.2429,
+      "image_y_fraction": 0.1369,
+      "component_pixels": 300,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.1618,
+      "image_x_fraction": 0.3594,
+      "image_y_fraction": 0.1368,
+      "component_pixels": 95,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.0701,
+      "image_x_fraction": 0.4362,
+      "image_y_fraction": 0.1369,
+      "component_pixels": 135,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.5642,
+      "image_x_fraction": 0.5998,
+      "image_y_fraction": 0.1369,
+      "component_pixels": 278,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "total_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.794,
+      "image_x_fraction": 0.6758,
+      "image_y_fraction": 0.1368,
+      "component_pixels": 67,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "current",
+      "normalised_position": 0.1243,
+      "image_x_fraction": 0.4542,
+      "image_y_fraction": 0.2183,
+      "component_pixels": 530,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "previous_5",
+      "normalised_position": -0.7151,
+      "image_x_fraction": 0.1763,
+      "image_y_fraction": 0.2185,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "previous_5",
+      "normalised_position": -0.2515,
+      "image_x_fraction": 0.3298,
+      "image_y_fraction": 0.2185,
+      "component_pixels": 325,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.0333,
+      "image_x_fraction": 0.424,
+      "image_y_fraction": 0.2186,
+      "component_pixels": 306,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.2898,
+      "image_x_fraction": 0.5089,
+      "image_y_fraction": 0.2185,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.7674,
+      "image_x_fraction": 0.667,
+      "image_y_fraction": 0.2185,
+      "component_pixels": 318,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.6503,
+      "image_x_fraction": 0.1977,
+      "image_y_fraction": 0.2182,
+      "component_pixels": 147,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.5739,
+      "image_x_fraction": 0.223,
+      "image_y_fraction": 0.2183,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.514,
+      "image_x_fraction": 0.2429,
+      "image_y_fraction": 0.2182,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.4281,
+      "image_x_fraction": 0.2713,
+      "image_y_fraction": 0.2183,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.1881,
+      "image_x_fraction": 0.4753,
+      "image_y_fraction": 0.2182,
+      "component_pixels": 72,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.2385,
+      "image_x_fraction": 0.4919,
+      "image_y_fraction": 0.2181,
+      "component_pixels": 86,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.3734,
+      "image_x_fraction": 0.5366,
+      "image_y_fraction": 0.2182,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.5722,
+      "image_x_fraction": 0.6024,
+      "image_y_fraction": 0.2183,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hi_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.8343,
+      "image_x_fraction": 0.6891,
+      "image_y_fraction": 0.2183,
+      "component_pixels": 148,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "current",
+      "normalised_position": -0.0827,
+      "image_x_fraction": 0.3856,
+      "image_y_fraction": 0.2996,
+      "component_pixels": 531,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "previous_5",
+      "normalised_position": -0.4239,
+      "image_x_fraction": 0.2727,
+      "image_y_fraction": 0.2999,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "previous_5",
+      "normalised_position": -0.0223,
+      "image_x_fraction": 0.4056,
+      "image_y_fraction": 0.3,
+      "component_pixels": 119,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "previous_5",
+      "normalised_position": 0.3385,
+      "image_x_fraction": 0.5251,
+      "image_y_fraction": 0.2999,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "previous_5",
+      "normalised_position": 0.4794,
+      "image_x_fraction": 0.5717,
+      "image_y_fraction": 0.2998,
+      "component_pixels": 317,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "previous_5",
+      "normalised_position": 0.5814,
+      "image_x_fraction": 0.6054,
+      "image_y_fraction": 0.2999,
+      "component_pixels": 318,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.6165,
+      "image_x_fraction": 0.2089,
+      "image_y_fraction": 0.2996,
+      "component_pixels": 225,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.5233,
+      "image_x_fraction": 0.2398,
+      "image_y_fraction": 0.2996,
+      "component_pixels": 250,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.177,
+      "image_x_fraction": 0.3544,
+      "image_y_fraction": 0.2995,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "rest_of_season",
+      "normalised_position": 0.0207,
+      "image_x_fraction": 0.4199,
+      "image_y_fraction": 0.2995,
+      "component_pixels": 143,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hi_runs",
+      "group": "rest_of_season",
+      "normalised_position": 0.8039,
+      "image_x_fraction": 0.6791,
+      "image_y_fraction": 0.2995,
+      "component_pixels": 301,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "current",
+      "normalised_position": 0.1921,
+      "image_x_fraction": 0.4766,
+      "image_y_fraction": 0.3809,
+      "component_pixels": 527,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "previous_5",
+      "normalised_position": -0.4079,
+      "image_x_fraction": 0.278,
+      "image_y_fraction": 0.3811,
+      "component_pixels": 321,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "previous_5",
+      "normalised_position": -0.1005,
+      "image_x_fraction": 0.3797,
+      "image_y_fraction": 0.3812,
+      "component_pixels": 318,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.1054,
+      "image_x_fraction": 0.4479,
+      "image_y_fraction": 0.3811,
+      "component_pixels": 304,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.3144,
+      "image_x_fraction": 0.5171,
+      "image_y_fraction": 0.3812,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "previous_5",
+      "normalised_position": 0.8108,
+      "image_x_fraction": 0.6814,
+      "image_y_fraction": 0.3812,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.6125,
+      "image_x_fraction": 0.2103,
+      "image_y_fraction": 0.381,
+      "component_pixels": 455,
+      "estimated_dot_count": 3
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.3516,
+      "image_x_fraction": 0.2966,
+      "image_y_fraction": 0.3809,
+      "component_pixels": 110,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.2312,
+      "image_x_fraction": 0.3365,
+      "image_y_fraction": 0.3809,
+      "component_pixels": 146,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.2622,
+      "image_x_fraction": 0.4998,
+      "image_y_fraction": 0.381,
+      "component_pixels": 87,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "hs_run_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.4583,
+      "image_x_fraction": 0.5647,
+      "image_y_fraction": 0.381,
+      "component_pixels": 375,
+      "estimated_dot_count": 3
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "current",
+      "normalised_position": -0.075,
+      "image_x_fraction": 0.3882,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 531,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "previous_5",
+      "normalised_position": -0.4972,
+      "image_x_fraction": 0.2484,
+      "image_y_fraction": 0.4625,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "previous_5",
+      "normalised_position": 0.086,
+      "image_x_fraction": 0.4415,
+      "image_y_fraction": 0.4625,
+      "component_pixels": 521,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "previous_5",
+      "normalised_position": 0.3851,
+      "image_x_fraction": 0.5405,
+      "image_y_fraction": 0.4624,
+      "component_pixels": 318,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "previous_5",
+      "normalised_position": 0.687,
+      "image_x_fraction": 0.6404,
+      "image_y_fraction": 0.4625,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.5688,
+      "image_x_fraction": 0.2247,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 224,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.3663,
+      "image_x_fraction": 0.2918,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.2879,
+      "image_x_fraction": 0.3177,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 148,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": -0.0023,
+      "image_x_fraction": 0.4123,
+      "image_y_fraction": 0.4624,
+      "component_pixels": 124,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": 0.5854,
+      "image_x_fraction": 0.6068,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": 0.7327,
+      "image_x_fraction": 0.6555,
+      "image_y_fraction": 0.4621,
+      "component_pixels": 39,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_hs_runs",
+      "group": "rest_of_season",
+      "normalised_position": 0.8444,
+      "image_x_fraction": 0.6925,
+      "image_y_fraction": 0.4623,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "current",
+      "normalised_position": 0.0082,
+      "image_x_fraction": 0.4157,
+      "image_y_fraction": 0.5436,
+      "component_pixels": 516,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "previous_5",
+      "normalised_position": -0.775,
+      "image_x_fraction": 0.1565,
+      "image_y_fraction": 0.5438,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "previous_5",
+      "normalised_position": -0.3255,
+      "image_x_fraction": 0.3053,
+      "image_y_fraction": 0.5438,
+      "component_pixels": 465,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "previous_5",
+      "normalised_position": 0.435,
+      "image_x_fraction": 0.557,
+      "image_y_fraction": 0.5437,
+      "component_pixels": 484,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.4654,
+      "image_x_fraction": 0.2589,
+      "image_y_fraction": 0.5436,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.3912,
+      "image_x_fraction": 0.2835,
+      "image_y_fraction": 0.5434,
+      "component_pixels": 75,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": -0.21,
+      "image_x_fraction": 0.3435,
+      "image_y_fraction": 0.5436,
+      "component_pixels": 368,
+      "estimated_dot_count": 3
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.0807,
+      "image_x_fraction": 0.4397,
+      "image_y_fraction": 0.5436,
+      "component_pixels": 124,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.5965,
+      "image_x_fraction": 0.6105,
+      "image_y_fraction": 0.5436,
+      "component_pixels": 151,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.6584,
+      "image_x_fraction": 0.6309,
+      "image_y_fraction": 0.5435,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "sprint_distance",
+      "group": "rest_of_season",
+      "normalised_position": 0.7704,
+      "image_x_fraction": 0.668,
+      "image_y_fraction": 0.5435,
+      "component_pixels": 279,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "current",
+      "normalised_position": -0.2338,
+      "image_x_fraction": 0.3356,
+      "image_y_fraction": 0.6249,
+      "component_pixels": 533,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "previous_5",
+      "normalised_position": -0.7023,
+      "image_x_fraction": 0.1805,
+      "image_y_fraction": 0.6252,
+      "component_pixels": 316,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "previous_5",
+      "normalised_position": -0.1546,
+      "image_x_fraction": 0.3618,
+      "image_y_fraction": 0.6252,
+      "component_pixels": 268,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "previous_5",
+      "normalised_position": -0.0016,
+      "image_x_fraction": 0.4125,
+      "image_y_fraction": 0.6251,
+      "component_pixels": 313,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "previous_5",
+      "normalised_position": 0.3287,
+      "image_x_fraction": 0.5218,
+      "image_y_fraction": 0.6252,
+      "component_pixels": 316,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "previous_5",
+      "normalised_position": 0.4897,
+      "image_x_fraction": 0.5751,
+      "image_y_fraction": 0.6251,
+      "component_pixels": 323,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": -0.6112,
+      "image_x_fraction": 0.2107,
+      "image_y_fraction": 0.6248,
+      "component_pixels": 153,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": -0.4539,
+      "image_x_fraction": 0.2628,
+      "image_y_fraction": 0.6249,
+      "component_pixels": 266,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": -0.3606,
+      "image_x_fraction": 0.2936,
+      "image_y_fraction": 0.6248,
+      "component_pixels": 157,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": 0.4188,
+      "image_x_fraction": 0.5516,
+      "image_y_fraction": 0.6249,
+      "component_pixels": 202,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": 0.7312,
+      "image_x_fraction": 0.655,
+      "image_y_fraction": 0.6249,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "num_sprints",
+      "group": "rest_of_season",
+      "normalised_position": 0.8446,
+      "image_x_fraction": 0.6926,
+      "image_y_fraction": 0.6249,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "current",
+      "normalised_position": -0.0772,
+      "image_x_fraction": 0.3874,
+      "image_y_fraction": 0.7062,
+      "component_pixels": 530,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "previous_5",
+      "normalised_position": -0.5402,
+      "image_x_fraction": 0.2342,
+      "image_y_fraction": 0.7066,
+      "component_pixels": 318,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "previous_5",
+      "normalised_position": -0.3751,
+      "image_x_fraction": 0.2888,
+      "image_y_fraction": 0.7065,
+      "component_pixels": 317,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "previous_5",
+      "normalised_position": 0.0072,
+      "image_x_fraction": 0.4154,
+      "image_y_fraction": 0.7066,
+      "component_pixels": 292,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "previous_5",
+      "normalised_position": 0.6739,
+      "image_x_fraction": 0.6361,
+      "image_y_fraction": 0.7065,
+      "component_pixels": 635,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.6334,
+      "image_x_fraction": 0.2034,
+      "image_y_fraction": 0.7061,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.4873,
+      "image_x_fraction": 0.2517,
+      "image_y_fraction": 0.706,
+      "component_pixels": 85,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.2368,
+      "image_x_fraction": 0.3346,
+      "image_y_fraction": 0.7062,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.1585,
+      "image_x_fraction": 0.3605,
+      "image_y_fraction": 0.7062,
+      "component_pixels": 151,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.0867,
+      "image_x_fraction": 0.4417,
+      "image_y_fraction": 0.7062,
+      "component_pixels": 156,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_accelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.785,
+      "image_x_fraction": 0.6728,
+      "image_y_fraction": 0.7061,
+      "component_pixels": 185,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "current",
+      "normalised_position": -0.1288,
+      "image_x_fraction": 0.3704,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 528,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "previous_5",
+      "normalised_position": -0.4618,
+      "image_x_fraction": 0.2601,
+      "image_y_fraction": 0.7879,
+      "component_pixels": 316,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "previous_5",
+      "normalised_position": 0.3257,
+      "image_x_fraction": 0.5208,
+      "image_y_fraction": 0.7878,
+      "component_pixels": 321,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "previous_5",
+      "normalised_position": 0.4819,
+      "image_x_fraction": 0.5725,
+      "image_y_fraction": 0.7879,
+      "component_pixels": 321,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.6406,
+      "image_x_fraction": 0.201,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 299,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": -0.363,
+      "image_x_fraction": 0.2928,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.0006,
+      "image_x_fraction": 0.4132,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 149,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.1302,
+      "image_x_fraction": 0.4561,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 155,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.3803,
+      "image_x_fraction": 0.5389,
+      "image_y_fraction": 0.7875,
+      "component_pixels": 102,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.5725,
+      "image_x_fraction": 0.6025,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "high_decelerations",
+      "group": "rest_of_season",
+      "normalised_position": 0.858,
+      "image_x_fraction": 0.697,
+      "image_y_fraction": 0.7876,
+      "component_pixels": 146,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "current",
+      "normalised_position": 0.7201,
+      "image_x_fraction": 0.6513,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 534,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "previous_5",
+      "normalised_position": -0.734,
+      "image_x_fraction": 0.17,
+      "image_y_fraction": 0.8691,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "previous_5",
+      "normalised_position": 0.3254,
+      "image_x_fraction": 0.5207,
+      "image_y_fraction": 0.8692,
+      "component_pixels": 323,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "previous_5",
+      "normalised_position": 0.4442,
+      "image_x_fraction": 0.56,
+      "image_y_fraction": 0.8691,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "previous_5",
+      "normalised_position": 0.6073,
+      "image_x_fraction": 0.614,
+      "image_y_fraction": 0.8692,
+      "component_pixels": 534,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": -0.687,
+      "image_x_fraction": 0.1856,
+      "image_y_fraction": 0.8687,
+      "component_pixels": 51,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": -0.5666,
+      "image_x_fraction": 0.2255,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 304,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": -0.1749,
+      "image_x_fraction": 0.3551,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 150,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": 0.0543,
+      "image_x_fraction": 0.431,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 156,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": 0.1466,
+      "image_x_fraction": 0.4615,
+      "image_y_fraction": 0.869,
+      "component_pixels": 152,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": 0.2722,
+      "image_x_fraction": 0.5031,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 99,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "top_speed",
+      "group": "rest_of_season",
+      "normalised_position": 0.3761,
+      "image_x_fraction": 0.5375,
+      "image_y_fraction": 0.8689,
+      "component_pixels": 80,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "current",
+      "normalised_position": 0.0383,
+      "image_x_fraction": 0.4257,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 532,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "previous_5",
+      "normalised_position": -0.4399,
+      "image_x_fraction": 0.2674,
+      "image_y_fraction": 0.9505,
+      "component_pixels": 319,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "previous_5",
+      "normalised_position": -0.2272,
+      "image_x_fraction": 0.3378,
+      "image_y_fraction": 0.9505,
+      "component_pixels": 320,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "previous_5",
+      "normalised_position": 0.5136,
+      "image_x_fraction": 0.583,
+      "image_y_fraction": 0.9505,
+      "component_pixels": 947,
+      "estimated_dot_count": 3
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": -0.6868,
+      "image_x_fraction": 0.1857,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 258,
+      "estimated_dot_count": 2
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": -0.514,
+      "image_x_fraction": 0.2429,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": -0.3605,
+      "image_x_fraction": 0.2937,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 154,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": -0.1677,
+      "image_x_fraction": 0.3575,
+      "image_y_fraction": 0.9502,
+      "component_pixels": 127,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": 0.1434,
+      "image_x_fraction": 0.4605,
+      "image_y_fraction": 0.9502,
+      "component_pixels": 150,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": 0.6509,
+      "image_x_fraction": 0.6285,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 135,
+      "estimated_dot_count": 1
+    },
+    {
+      "metric_id": "recovery_time",
+      "group": "rest_of_season",
+      "normalised_position": 0.7705,
+      "image_x_fraction": 0.668,
+      "image_y_fraction": 0.9503,
+      "component_pixels": 308,
+      "estimated_dot_count": 2
+    }
+  ]
+}
